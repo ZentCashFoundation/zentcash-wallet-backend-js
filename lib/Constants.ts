@@ -150,7 +150,7 @@ export const MAX_BLOCK_SIZE_GROWTH_SPEED_DENOMINATOR: number
 /**
  * Initial block size
  */
-export const MAX_BLOCK_SIZE_INITIAL: number = 100000;
+export const MAX_BLOCK_SIZE_INITIAL: number = 10000000;
 
 /**
  * Reserved space for miner transaction in block
@@ -165,7 +165,7 @@ export const FUSION_TX_MIN_INPUT_COUNT = 12;
 /**
  * Max size in bytes a fusion transaction can be
  */
-export const MAX_FUSION_TX_SIZE = 30000;
+export const MAX_FUSION_TX_SIZE = 3000000;
 
 /**
  * Required ratio of inputs to outputs in fusion transactions

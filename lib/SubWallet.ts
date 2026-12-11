@@ -418,7 +418,7 @@ export class SubWallet {
 
     public haveSpendableInput(input: TransactionInput, currentHeight: number): boolean {
         for (const i of this.unspentInputs) {
-            if (input.key == i.key) {
+            if (input.key === i.key) {
                 return isInputUnlocked(i.unlockTime, currentHeight);
             }
         }

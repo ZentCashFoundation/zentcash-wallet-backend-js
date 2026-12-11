@@ -271,7 +271,7 @@ export class Config implements IConfig {
      * something like 2 because it makes for pretty resulting fees
      * - 5 ZTC vs 5.12 ZTC. You can read this as.. the fee per chunk
      * is 500 atomic units. The fee per byte is 500 / chunk size. */
-    public minimumFeePerByte = 26 / this.feePerByteChunkSize;
+    public minimumFeePerByte = 128 / this.feePerByteChunkSize;
 
     /**
      * Mapping of height to mixin maximum and mixin minimum

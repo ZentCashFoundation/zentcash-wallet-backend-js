@@ -588,7 +588,7 @@ export class SubWallets {
 
         /* Push into base 10 buckets. Smallest amount buckets will come first, and
          * largest amounts within those buckets come first */
-        let buckets: Map<number, Array<TxInputAndOwner>> = new Map();
+        let buckets: Map<number, TxInputAndOwner[]> = new Map();
 
         for (const input of availableInputs) {
 
@@ -608,7 +608,7 @@ export class SubWallets {
 
         /* ES6 maps are sorted by insertion order, so we create a new map, sorting
          * the buckets we want first in the resulting map, first. */
-        buckets = new Map<number, Array<TxInputAndOwner>>([...buckets].sort((a, b) => {
+        buckets = new Map<number, TxInputAndOwner[]>([...buckets].sort((a, b) => {
             return a[0] > b[0] ? 1 : -1;
         }));
 

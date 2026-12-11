@@ -233,7 +233,7 @@ export function getMaxTxSize(currentHeight: number, blockTime: number = 30): num
     const y: number = 125000;
 
     /* Need space for the miner transaction */
-    return Math.min(x, y) - CRYPTONOTE_COINBASE_BLOB_RESERVED_SIZE;
+    return MAX_BLOCK_SIZE_INITIAL - CRYPTONOTE_COINBASE_BLOB_RESERVED_SIZE;
 }
 
 /**
@@ -345,7 +345,7 @@ export function estimateTransactionSize(
     const KEY_IMAGE_SIZE: number = 32;
     const OUTPUT_KEY_SIZE: number = 32;
     const AMOUNT_SIZE = 8 + 2; // varint
-    const GLOBAL_INDEXES_VECTOR_SIZE_SIZE: number = 1 // varint
+    const GLOBAL_INDEXES_VECTOR_SIZE_SIZE: number = 1; // varint
     const GLOBAL_INDEXES_INITIAL_VALUE_SIZE: number = 4; // varint
     const GLOBAL_INDEXES_DIFFERENCE_SIZE: number = 4; // varint
     const SIGNATURE_SIZE: number = 64;
