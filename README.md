@@ -2,7 +2,7 @@
 
 [![NPM](https://nodei.co/npm/zentcash-wallet-backend.png?compact=true)](https://npmjs.org/package/zentcash-wallet-backend)
 
-![Prerequisite](https://img.shields.io/badge/node-%3E%3D8-blue.svg) [![Documentation](https://img.shields.io/badge/documentation-yes-brightgreen.svg)](https://zent.cash/zentcash-wallet-backend-js) [![Maintenance](https://img.shields.io/badge/Maintained%3F-yes-green.svg)](https://github.com/ZentCashFoundation/zentcash-wallet-backend-js/graphs/commit-activity) [![License: GPL-3.0](https://img.shields.io/badge/License-GPL--3.0-yellow.svg)](https://github.com/ZentCashFoundation/zentcash-wallet-backend-js/blob/main/LICENSE)
+![Prerequisite](https://img.shields.io/badge/node-%3E%3D20-blue.svg) [![Documentation](https://img.shields.io/badge/documentation-yes-brightgreen.svg)](https://zent.cash/zentcash-wallet-backend-js) [![Maintenance](https://img.shields.io/badge/Maintained%3F-yes-green.svg)](https://github.com/ZentCashFoundation/zentcash-wallet-backend-js/graphs/commit-activity) [![License: GPL-3.0](https://img.shields.io/badge/License-GPL--3.0-yellow.svg)](https://github.com/ZentCashFoundation/zentcash-wallet-backend-js/blob/main/LICENSE)
 
 # Zent Cash Wallet Backend
 
