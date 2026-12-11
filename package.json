@@ -2,6 +2,10 @@
   "name": "zentcash-wallet-backend",
   "version": "5.0.5",
   "description": "",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ZentCashFoundation/zentcash-wallet-backend-js.git"
+  },
   "main": "dist/lib/index.js",
   "types": "dist/lib/index.d.ts",
   "scripts": {
